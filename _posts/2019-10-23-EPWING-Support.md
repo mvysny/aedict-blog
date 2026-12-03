@@ -7,7 +7,7 @@ Several users has been asking to add support for EPWING-based dictionaries such 
 Daijisen 大辞泉, 日本史辞典 or Kojien 広辞苑 to Aedict.
 
 The only EPWING dictionary currently supported by Aedict is Daijirin 大辞林;
-please see [Daijirin 大辞泉](../Daijirin/) for more details on how to download it
+please see [Daijirin 大辞林](../Daijirin/) for more details on how to download it
 to your Aedict.
 
 Unfortunately no other EPWING dictionary support is planned. The reason for that is
@@ -19,7 +19,7 @@ format, which makes it impossible to create one tool which extracts data from EP
 However, if you manage to get the data out of the EPWING dictionary into JMDict format,
 just let me know at support@aedict.eu and I will happily add the dictionary into Aedict.
 Since the dictionaries are commercial, the dictionaries will only be available for users
-which provide a proof-of-purchase. See [Daijirin 大辞泉](../Daijirin/) for more details.
+which provide a proof-of-purchase. See [Daijirin 大辞林](../Daijirin/) for more details.
 
 I've used the [NOJ Dumpers Docker port](https://github.com/mvysny/noj_dumpers_docker)
 to extract data from Daijirin - maybe the tool could prove useful to extract data
